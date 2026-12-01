@@ -31,8 +31,8 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/AntiGravity">
-        <img src="https://avatars.githubusercontent.com/u/102871676?v=4" width="72" alt="Antigravity"/><br />
+      <a href="https://github.com/apps/gemini-code-assist">
+        <img src="https://avatars.githubusercontent.com/in/956858?v=4" width="72" alt="Antigravity"/><br />
         <sub><b>Antigravity</b></sub>
       </a>
     </td>
